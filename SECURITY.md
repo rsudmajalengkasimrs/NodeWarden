@@ -1,5 +1,4 @@
 # Security Policy
-
 ## Reporting a Vulnerability
 
 Thank you for helping keep NodeWarden safe.
